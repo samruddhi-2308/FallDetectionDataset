@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Fall Detection Dataset (State-to-Fall + ADL)"
+message: "If you use this dataset, please cite it using this citation file."
+type: dataset
+authors:
+  - name: "Samruddhi Lakare"
+  - name: "Shreeya Tapaswi"
+  - name: "Vedant Karne"
+  - name: "Yash Vidhate"
+version: "1.0.0"
+date-released: 2026-04-13
+license: "CC-BY-NC-4.0"
+keywords:
+  - fall detection
+  - activity recognition
+  - computer vision
+  - video dataset
+  - adl
+abstract: "A video dataset containing sitting-to-fall, sleeping-to-fall, standing-to-fall, and ADL no-fall clips for fall detection research."
